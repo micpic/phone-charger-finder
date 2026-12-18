@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phone charger finder</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0a0f14;
+      color: #e8eef4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container { width: 100%; max-width: 560px; }
+
+    h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+
+    .tagline {
+      color: #7a9ab5;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .link-card {
+      padding: 1rem 1.25rem;
+      background: #111820;
+      border: 1px solid #1e2d3d;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #e8eef4;
+      transition: border-color 0.15s ease;
+    }
+
+    .link-card:hover { border-color: #00b4a0; }
+
+    .link-card .label { font-weight: 500; display: block; }
+    .link-card .desc { font-size: 0.8rem; color: #7a9ab5; }
+
+    @media (max-width: 420px) {
+      h1 { font-size: 2rem; }
+      .links { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Phone charger finder</h1>
+    <p class="tagline">Pick a phone. The card shows the peak charge, an everyday fast charge, and a cooler overnight rate, plus the protocol and cable each one needs.
+
+Brand</p>
+
+    <div class="links">
+      <a class="link-card" href="https://calmyourvolts.com/tools/phone-charger-finder/">
+        <span class="label">Phone charger finder</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
